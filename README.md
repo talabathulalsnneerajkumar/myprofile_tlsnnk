@@ -1,137 +1,159 @@
-<div align="center">
+# TALABATHULA L S N NEERAJ KUMAR
 
-# 👋 Hi, I'm TALABATHULA L S N NEERAJ KUMAR
+### Data Analyst (Fresher) — SQL • Python • Excel • Power BI
 
-### 📊 Data Analyst (Fresher) | SQL • Python • Excel • Power BI
+**📍 Hyderabad | Bengaluru | Remote &nbsp;•&nbsp; 🟢 Open to Work — Entry-Level Data Analyst Roles**
 
-**Hyderabad | Bengaluru | Remote — Open to Work**
+> MCA graduate turning raw data into decision-ready insights — 9 months across 2 internships, 82,120 records analysed, 12 KPIs built, 2 interactive Power BI dashboards delivered.
 
-*Turning raw data into clear, decision-ready insights.*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-TALABATHULA%20L%20S%20N%20NEERAJ%20KUMAR-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talabathula-l-s-n-neeraj-kumar/)
+[![GitHub](https://img.shields.io/badge/GitHub-talaathulalsnneerajkumar-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/talabathulalsnneerajkumar)
+[![Email](https://img.shields.io/badge/Email-talabathulalsnneerajkumar@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:talabathulalsnneerajkumar@gmail.com)
+[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Data%20Analyst-2E7D32?style=flat-square)](https://www.linkedin.com/in/talabathula-l-s-n-neeraj-kumar/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talabathula-l-s-n-neeraj-kumar/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/talabathulalsnneerajkumar)
-[![Email](https://img.shields.io/badge/Email-talabathulalsnneerajkumar@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:talabathulalsnneerajkumar@gmail.com)
+📧 talabathulalsnneerajkumar@gmail.com &nbsp;|&nbsp; 📱 +91-8978157684 &nbsp;|&nbsp; 📍 Hyderabad, India
 
-📧 talabathulalsnneerajkumar@gmail.com | 📱 +91-8978157684 | 📍 Hyderabad, India
+---
 
-</div>
+## ✨ At a Glance
+
+|  |  |
+|---|---|
+| **Role** | Data Analyst (Fresher) / Junior Data Analyst / MIS Executive / Reporting Analyst |
+| **Experience** | 9 months — 2 internships |
+| **Records analysed** | **82,120** — 60,120 retail + 22,000 hospital |
+| **KPIs built** | **12** — 6 retail + 6 hospital |
+| **Tools** | SQL, Python, Excel, Power BI, DAX, Power Query |
+| **Education** | MCA — CGPA 8.01/10 • B.Sc Computer Science — CGPA 7.29/10 |
+| **Certifications** | 5 |
+| **Location** | Hyderabad • Bengaluru • Remote |
 
 ---
 
 ## 👨‍💻 About Me
 
-MCA graduate and aspiring **Data Analyst** with 9 months of hands-on experience across 2 internships. I have analysed **82,120 records** across retail and hospital projects, built **12 KPIs**, and created interactive Power BI dashboards that turn messy, real-world data into clear reports.
+I'm an MCA graduate who works the full analyst loop: **clean → model → measure → visualise → explain**.
 
-I specialise in data cleaning, KPI design, and dashboard development — and I'm looking for an entry-level Data Analyst role in Hyderabad, Bengaluru, or Remote.
+I don't just build dashboards — I start from the business question, find what the data actually says, and present it so a non-technical team can act on it. My two projects were built that way, on real-sized datasets, with KPIs a manager would actually use.
 
-- 🎓 **MCA, Sri Y.N. College, Narsapuram — CGPA 8.01/10 (2024–2026)**
-- 📊 **Data Analyst (Fresher)** — SQL first, then Python, Excel, and Power BI
-- 🛠️ **9 months, 2 internships, 2 analytics projects, 5 certifications**
-- 🎯 **Looking for:** Data Analyst, Junior Data Analyst, Data Analyst Trainee, MIS Executive, Reporting Analyst
+**What I can do for a team:**
+- Clean and transform messy, real-world data with SQL, Power Query, and Python
+- Design KPIs and build DAX measures that answer a business question, not just show a chart
+- Build interactive Power BI dashboards and explain the finding in plain language
+- Report with Excel — PivotTables, XLOOKUP/VLOOKUP, and structured, checkable outputs
 
 ---
 
-## 🧰 Technical Skills
+## 🧰 Core Skills
 
-### 📊 Query & Analysis — SQL first
-SQL • Joins • Subqueries • CTEs • Data Modelling • MySQL • SQLite
-
-### 🐍 Programming
-Python • Pandas • NumPy • Matplotlib • Seaborn • Jupyter Notebook
-
-### 📈 Business Intelligence & Visualisation
-Power BI • DAX • Power Query • Data Modelling • Data Visualisation • Data Storytelling • Dashboard Development
-
-### 📗 Excel & Reporting
-Microsoft Excel (Advanced) • Pivot Tables • VLOOKUP / XLOOKUP • Data Cleaning • Data Manipulation • MIS Reporting • KPI Design
-
-### 💻 Tools
-Git • GitHub • VS Code • Jupyter Notebook
+| Area | Skills |
+|---|---|
+| **SQL & Databases** | SQL, Joins, Subqueries, CTEs, Data Modelling, MySQL, SQLite |
+| **Python** | Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook |
+| **BI & Visualisation** | Power BI, DAX, Power Query, Data Modelling, Data Visualisation, Data Storytelling, Dashboard Development |
+| **Excel & Reporting** | Advanced Excel, Pivot Tables, VLOOKUP / XLOOKUP, Data Cleaning, Data Manipulation, MIS Reporting, KPI Design |
+| **Tools** | Git, GitHub, VS Code, Jupyter Notebook |
 
 ---
 
 ## 💼 Experience
 
 ### Data Analyst Intern — NextGen DATA and AI Academy
-**Aug 2026 – Nov 2026 | Hyderabad**
+**Aug 2026 – Nov 2026 • Hyderabad**
 
 - Cleaned, transformed, and organised raw data using Excel, SQL, and Power Query.
-- Analysed data, identified trends and patterns, calculated KPIs using DAX, and created interactive dashboards in Power BI.
-- Interpreted data, identified business performance issues, and provided insights to support better decisions.
+- Calculated KPIs using DAX and built interactive Power BI dashboards to track business performance.
+- Analysed trends and patterns, identified performance issues, and provided insights to support better decisions.
 
 ### Python Developer Intern (Data Analysis) — HMI Engineering Services
 **Jan 2026 – May 2026**
 
-- Performed data analysis, data visualisation, and statistical analysis using Python.
-- Used Python libraries to process, analyse, and interpret datasets.
-- Assisted in data reporting and identifying meaningful insights from data.
+- Performed data analysis, visualisation, and statistical analysis using Python.
+- Used Python libraries (Pandas, NumPy, Matplotlib, Seaborn) to process and interpret datasets.
+- Assisted in data reporting and in identifying meaningful insights from data.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🛒 01. NextGen Retail — Store Sales Performance Analysis
-**Tools:** Power BI • DAX • Power Query • SQL  
-**Question:** Which stores, regions, and categories are underperforming against target?
+### 🛒 NextGen Retail — Store Sales Performance Analysis
+**Power BI • DAX • Power Query • SQL • Retail Analytics**
 
-- Analysed **60,120 retail sales records** across 25 stores and 20 cities for 2024–2025.
-- Created KPIs: Total Net Sales, Gross Profit, Gross Margin %, Average Bill Value, YoY Growth %, Target Achievement %.
-- Analysed regional sales, top-performing stores, product categories, discounts, and payment trends.
-- Built DAX measures and time-intelligence calculations.
-- **Result:** The dashboard gave a clear view of sales performance across stores, cities, and product categories.
+|  |  |
+|---|---|
+| **Business question** | Which stores, regions, and categories are underperforming against target? |
+| **Dataset** | 60,120 sales records • 25 stores • 20 cities • 2024–2025 |
+| **KPIs** | Total Net Sales, Gross Profit, Gross Margin %, Average Bill Value, YoY Growth %, Target Achievement % |
+| **Method** | DAX measures, time-intelligence calculations, regional / store / category analysis, discount & payment trends |
+| **Finding** | The dashboard gave a clear view of sales performance across stores, cities, and product categories. |
 
-### 🏥 02. MediCare India — Hospital Operations & Revenue Analysis
-**Tools:** Power BI • DAX • Power Query  
-**Question:** How are patient trends, revenue, and operations performing across departments?
+### 🏥 MediCare India — Hospital Operations & Revenue Analysis
+**Power BI • DAX • Power Query • Healthcare Analytics**
 
-- Analysed **22,000 hospital admission records** to evaluate patient trends, hospital revenue, and operational performance.
-- Created KPIs: Total Admissions, Total Revenue, Average Length of Stay (ALOS), Bed Occupancy %, Readmission Rate %, Patient Satisfaction.
-- Analysed department-wise revenue, insurance coverage, mortality rates, and patient admission trends.
-- **Result:** The dashboard gave a clear view of hospital operations and revenue performance across departments.
+|  |  |
+|---|---|
+| **Business question** | How are patient trends, revenue, and operations performing across departments? |
+| **Dataset** | 22,000 hospital admission records |
+| **KPIs** | Total Admissions, Total Revenue, Average Length of Stay (ALOS), Bed Occupancy %, Readmission Rate %, Patient Satisfaction |
+| **Method** | Power Query cleaning, DAX healthcare KPIs, department-wise revenue, insurance, mortality, and admission-trend analysis |
+| **Finding** | The dashboard gave a clear view of hospital operations and revenue performance across departments. |
 
-> 📊 Live Power BI dashboards: available on request — links to be added here.
+> 📊 **Live dashboards:** available on request — links to be added here.
 
 ---
 
 ## 🎓 Education
 
-- **Master of Computer Applications (MCA)** — Sri Y.N. College, Narsapuram — **CGPA 8.01/10** — Sep 2024 – May 2026
-- **B.Sc, Computer Science** — B.R.R. & G.K.R. Chambers Degree College, Palakollu — **CGPA 7.29/10** — Dec 2020 – Sep 2023
+| Degree | Institution | CGPA | Period |
+|---|---|---|---|
+| **MCA** | Sri Y.N. College, Narsapuram | **8.01 / 10** | Sep 2024 – May 2026 |
+| **B.Sc, Computer Science** | B.R.R. & G.K.R. Chambers Degree College, Palakollu | **7.29 / 10** | Dec 2020 – Sep 2023 |
 
 ## 📜 Certifications
 
-- Python Developer Training — HMI Engineering Services
-- Prompt Engineering for Everyone — IBM SkillsNetwork
-- Microsoft Excel Basic to Advanced — NextGen DATA and AI Academy
-- SQL — NextGen DATA and AI Academy
-- Power BI — NextGen DATA and AI Academy
+- **Python Developer Training** — HMI Engineering Services
+- **Prompt Engineering for Everyone** — IBM SkillsNetwork
+- **Microsoft Excel Basic to Advanced** — NextGen DATA and AI Academy
+- **SQL** — NextGen DATA and AI Academy
+- **Power BI** — NextGen DATA and AI Academy
 
 ---
 
-## 📊 GitHub Statistics
+## 📈 Currently Focused On
+
+- SQL — Joins, Subqueries, CTEs & Window Functions
+- Python — Data Manipulation & Exploratory Data Analysis
+- Excel — PivotTables, Lookup Functions & Data Cleaning
+- Power BI — DAX, Data Modeling & Dashboard Development
+- Statistics — Descriptive Statistics & Analytical Concepts
+- Business Analytics — KPI Analysis & Data Storytelling
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=talabathulalsnneerajkumar&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+![Neeraj's GitHub Stats](https://github-readme-stats.vercel.app/api?username=talabathulalsnneerajkumar&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=talabathulalsnneerajkumar&layout=compact&hide_border=true&theme=transparent" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=talabathulalsnneerajkumar&layout=compact&hide_border=true&theme=transparent)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=talabathulalsnneerajkumar&hide_border=true&theme=transparent)
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
-- 💼 LinkedIn: https://www.linkedin.com/in/talabathula-l-s-n-neeraj-kumar/
-- 💻 GitHub: https://github.com/talabathulalsnneerajkumar
-- 📧 Email: talabathulalsnneerajkumar@gmail.com
+I'm looking for an entry-level **Data Analyst** role in **Hyderabad, Bengaluru, or Remote**. If you're hiring, or want to see my dashboards and project work, reach out:
+
+- 💼 **LinkedIn:** https://www.linkedin.com/in/talabathula-l-s-n-neeraj-kumar/
+- 💻 **GitHub:** https://github.com/talabathulalsnneerajkumar
+- 📧 **Email:** talabathulalsnneerajkumar@gmail.com
 
 ---
 
-<div align="center">
-
-💬 *"Data is fuel to drive the race of AI era."*
-
-### 🚀 Always Learning • Always Analyzing • Always Growing
-
-</div>
+> *"Data is fuel to drive the race of AI era."*
+>
+> **Always Learning • Always Analyzing • Always Growing**
