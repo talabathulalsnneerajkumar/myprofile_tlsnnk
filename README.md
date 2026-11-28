@@ -1,13 +1,18 @@
-
 <div align="center">
 
 # 👋 Hi, I'm TALABATHULA L S N NEERAJ KUMAR
 
-### 📊 Aspiring Data Analyst | SQL • Python • Excel • Power BI
+### 📊 Data Analyst (Fresher) | SQL • Python • Excel • Power BI
 
-*Turning raw data into meaningful insights to support smarter business decisions.*
+**Hyderabad | Bengaluru | Remote — Open to Work**
 
-<img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&size=18&pause=1500&color=3B82F6&center=true&vCenter=true&width=650&lines=Data+Analytics+%7C+Business+Intelligence;Interactive+Dashboard+Development;SQL+%7C+Python+%7C+Excel+%7C+Power+BI;Transforming+Data+Into+Insights" alt="Typing animation" />
+*Turning raw data into clear, decision-ready insights.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talabathula-l-s-n-neeraj-kumar/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/talabathulalsnneerajkumar)
+[![Email](https://img.shields.io/badge/Email-talabathulalsnneerajkumar@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:talabathulalsnneerajkumar@gmail.com)
+
+📧 talabathulalsnneerajkumar@gmail.com | 📱 +91-8978157684 | 📍 Hyderabad, India
 
 </div>
 
@@ -15,136 +20,91 @@
 
 ## 👨‍💻 About Me
 
-I'm an MCA graduate passionate about **Data Analytics, Business Intelligence, and Data-Driven Decision Making**. I enjoy working with data, uncovering patterns, analyzing business performance, and creating interactive dashboards that turn complex data into actionable insights.
+MCA graduate and aspiring **Data Analyst** with 9 months of hands-on experience across 2 internships. I have analysed **82,120 records** across retail and hospital projects, built **12 KPIs**, and created interactive Power BI dashboards that turn messy, real-world data into clear reports.
 
-- 🎓 MCA Graduate — 2026
-- 📊 Aspiring Data Analyst
-- 📈 Interested in Business Intelligence & Data Visualization
-- 🛠️ Hands-on experience building analytical projects and dashboards
-- 🌱 Continuously learning SQL, Python, Excel, Power BI & Statistics
-- 🎯 Looking for entry-level opportunities in Data Analytics
+I specialise in data cleaning, KPI design, and dashboard development — and I'm looking for an entry-level Data Analyst role in Hyderabad, Bengaluru, or Remote.
+
+- 🎓 **MCA, Sri Y.N. College, Narsapuram — CGPA 8.01/10 (2024–2026)**
+- 📊 **Data Analyst (Fresher)** — SQL first, then Python, Excel, and Power BI
+- 🛠️ **9 months, 2 internships, 2 analytics projects, 5 certifications**
+- 🎯 **Looking for:** Data Analyst, Junior Data Analyst, Data Analyst Trainee, MIS Executive, Reporting Analyst
 
 ---
 
 ## 🧰 Technical Skills
 
-<div align="center">
+### 📊 Query & Analysis — SQL first
+SQL • Joins • Subqueries • CTEs • Data Modelling • MySQL • SQLite
 
-### 📊 Data Analysis
+### 🐍 Programming
+Python • Pandas • NumPy • Matplotlib • Seaborn • Jupyter Notebook
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" />
+### 📈 Business Intelligence & Visualisation
+Power BI • DAX • Power Query • Data Modelling • Data Visualisation • Data Storytelling • Dashboard Development
 
-### 📈 Business Intelligence & Visualization
+### 📗 Excel & Reporting
+Microsoft Excel (Advanced) • Pivot Tables • VLOOKUP / XLOOKUP • Data Cleaning • Data Manipulation • MIS Reporting • KPI Design
 
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/DAX-Analytics-8C52FF?style=flat-square" />
-<img src="https://img.shields.io/badge/Power_Query-Data_Transformation-217346?style=flat-square" />
+### 💻 Tools
+Git • GitHub • VS Code • Jupyter Notebook
 
-### 🐍 Python Libraries
+---
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Seaborn-Visualization-4C72B0?style=flat-square&logo=python&logoColor=white" />
+## 💼 Experience
 
-### 💻 Tools & Platforms
+### Data Analyst Intern — NextGen DATA and AI Academy
+**Aug 2026 – Nov 2026 | Hyderabad**
 
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+- Cleaned, transformed, and organised raw data using Excel, SQL, and Power Query.
+- Analysed data, identified trends and patterns, calculated KPIs using DAX, and created interactive dashboards in Power BI.
+- Interpreted data, identified business performance issues, and provided insights to support better decisions.
 
-</div>
+### Python Developer Intern (Data Analysis) — HMI Engineering Services
+**Jan 2026 – May 2026**
+
+- Performed data analysis, data visualisation, and statistical analysis using Python.
+- Used Python libraries to process, analyse, and interpret datasets.
+- Assisted in data reporting and identifying meaningful insights from data.
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🛒 01. NextGen Retail — Store Sales Performance Analysis
-
 **Tools:** Power BI • DAX • Power Query • SQL  
-**Domain:** Retail Analytics & Business Intelligence
+**Question:** Which stores, regions, and categories are underperforming against target?
 
-Analyzed retail sales data to evaluate sales performance, profitability, growth, and target achievement across stores, cities, and product categories.
-
-#### 📌 Dataset Overview
-
-- 📄 60,120 sales records
-- 🏬 25 stores
-- 🌍 20 cities
-- 📅 2024–2025
-
-#### 📊 Key KPIs
-
-- Total Net Sales
-- Gross Profit
-- Gross Margin %
-- Average Bill Value
-- Year-over-Year (YoY) Growth %
-- Target Achievement %
-
-#### 🔍 Analysis
-
-- Regional and store-level sales performance
-- Top-performing stores and product categories
-- Discount and payment trends
-- Sales growth and target comparisons
-
-#### ⚙️ Technical Work
-
-- Created business KPI measures using DAX.
-- Implemented time-intelligence calculations.
-- Analyzed store and regional performance.
-- Developed interactive dashboards for sales monitoring.
-
----
+- Analysed **60,120 retail sales records** across 25 stores and 20 cities for 2024–2025.
+- Created KPIs: Total Net Sales, Gross Profit, Gross Margin %, Average Bill Value, YoY Growth %, Target Achievement %.
+- Analysed regional sales, top-performing stores, product categories, discounts, and payment trends.
+- Built DAX measures and time-intelligence calculations.
+- **Result:** The dashboard gave a clear view of sales performance across stores, cities, and product categories.
 
 ### 🏥 02. MediCare India — Hospital Operations & Revenue Analysis
-
 **Tools:** Power BI • DAX • Power Query  
-**Domain:** Healthcare Analytics & Operational Performance
+**Question:** How are patient trends, revenue, and operations performing across departments?
 
-Analyzed hospital admission data to understand patient trends, hospital revenue, operational performance, and healthcare service metrics.
+- Analysed **22,000 hospital admission records** to evaluate patient trends, hospital revenue, and operational performance.
+- Created KPIs: Total Admissions, Total Revenue, Average Length of Stay (ALOS), Bed Occupancy %, Readmission Rate %, Patient Satisfaction.
+- Analysed department-wise revenue, insurance coverage, mortality rates, and patient admission trends.
+- **Result:** The dashboard gave a clear view of hospital operations and revenue performance across departments.
 
-#### 📌 Dataset Overview
-
-- 🏥 22,000 hospital admission records
-
-#### 📊 Key KPIs
-
-- Total Admissions
-- Total Revenue
-- Average Length of Stay (ALOS)
-- Bed Occupancy %
-- Readmission Rate %
-- Patient Satisfaction
-
-#### 🔍 Analysis
-
-- Department-wise revenue
-- Insurance coverage analysis
-- Mortality rates
-- Patient admission trends
-- Hospital operational performance
-
-#### ⚙️ Technical Work
-
-- Cleaned and transformed data using Power Query.
-- Developed DAX measures for healthcare KPIs.
-- Analyzed revenue and department performance.
-- Created interactive reports for hospital operations.
+> 📊 Live Power BI dashboards: available on request — links to be added here.
 
 ---
 
-## 📚 Currently Learning
+## 🎓 Education
 
-- 🗄️ SQL — Joins, Subqueries, CTEs & Window Functions
-- 🐍 Python — Data Manipulation & Exploratory Data Analysis
-- 📗 Excel — PivotTables, Lookup Functions & Data Cleaning
-- 📊 Power BI — DAX, Data Modeling & Dashboard Development
-- 📈 Statistics — Descriptive Statistics & Analytical Concepts
-- 💡 Business Analytics — KPI Analysis & Data Storytelling
+- **Master of Computer Applications (MCA)** — Sri Y.N. College, Narsapuram — **CGPA 8.01/10** — Sep 2024 – May 2026
+- **B.Sc, Computer Science** — B.R.R. & G.K.R. Chambers Degree College, Palakollu — **CGPA 7.29/10** — Dec 2020 – Sep 2023
+
+## 📜 Certifications
+
+- Python Developer Training — HMI Engineering Services
+- Prompt Engineering for Everyone — IBM SkillsNetwork
+- Microsoft Excel Basic to Advanced — NextGen DATA and AI Academy
+- SQL — NextGen DATA and AI Academy
+- Power BI — NextGen DATA and AI Academy
 
 ---
 
@@ -152,9 +112,9 @@ Analyzed hospital admission data to understand patient trends, hospital revenue,
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=talabathula-l-s-n-neeraj-kumar&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=talabathulalsnneerajkumar&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=talabathula-l-s-n-neeraj-kumar&layout=compact&hide_border=true&theme=transparent" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=talabathulalsnneerajkumar&layout=compact&hide_border=true&theme=transparent" />
 
 </div>
 
@@ -162,17 +122,9 @@ Analyzed hospital admission data to understand patient trends, hospital revenue,
 
 ## 🤝 Connect With Me
 
-<div align="center">
-
-<a href="https://www.linkedin.com/in/talabathula-l-s-n-neeraj-kumar/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://github.com/talabathula-l-s-n-neeraj-kumar">
-<img src="https://img.shields.io/badge/GitHub-Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
+- 💼 LinkedIn: https://www.linkedin.com/in/talabathula-l-s-n-neeraj-kumar/
+- 💻 GitHub: https://github.com/talabathulalsnneerajkumar
+- 📧 Email: talabathulalsnneerajkumar@gmail.com
 
 ---
 
