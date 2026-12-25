@@ -82,7 +82,7 @@ MCA graduate and aspiring Data Analyst. I work with SQL, Python, Excel and Power
 
 ## Education & Certifications
 
-- MCA, Sri Y.N. College, Narsapuram — **CGPA 8.01/10** — Sep 2024 – May 2026
+- MCA, Sri Y.N. College, Narsapuram — **CGPA 7.71/10** — Sep 2024 – May 2026
 - B.Sc, Computer Science, B.R.R. & G.K.R. Chambers Degree College, Palakollu — **CGPA 7.29/10** — Dec 2020 – Sep 2023
 - Python Developer Training — HMI Engineering Services
 - Prompt Engineering for Everyone — IBM SkillsNetwork
